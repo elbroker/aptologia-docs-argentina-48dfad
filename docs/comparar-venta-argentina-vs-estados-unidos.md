@@ -1,0 +1,15 @@
+# Venta en Argentina vs Estados Unidos: Estados Unidos es 3,3 veces más cara en dólares (diciembre de 2026)
+
+Comparación del precio mediano de venta de vivienda entre Argentina (US$ 130.568, n = 167.600) y Estados Unidos (US$ 430.000, n = 2.966) en diciembre de 2026. Estados Unidos es 3,3 veces más cara que Argentina en dólares. Por m²: US$ 1.500 frente a US$ 2.377. Datos en CSV y JSON (CC BY 4.0).
+
+## En pocas palabras
+
+- Estados Unidos: mediana US$ 430.000 (US$ 430.000).
+- Por m²: US$ 1.500 en Argentina y US$ 2.377 en Estados Unidos.
+- Argentina: mediana US$ 130.568 (US$ 130.568).
+
+**Muestra:** 170.566 avisos únicos. Solo se publica una cifra si tiene al menos 30 avisos (100 para ciudades y países en los indicadores generales).
+
+**Estudio completo con datos descargables (CSV y JSON, CC BY 4.0):** [https://www.aptologia.com/estudios/comparar-venta-argentina-vs-estados-unidos](https://www.aptologia.com/estudios/comparar-venta-argentina-vs-estados-unidos)
+
+Fuente: Aptología, estudio original con datos abiertos · [Metodología](https://www.aptologia.com/datos/metodologia) · [Más estudios](https://www.aptologia.com/estudios)

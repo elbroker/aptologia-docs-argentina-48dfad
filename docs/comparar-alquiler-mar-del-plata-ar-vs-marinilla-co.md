@@ -1,0 +1,15 @@
+# Alquiler en Mar del Plata (Argentina) vs Marinilla (Colombia): Mar del Plata (Argentina) es 1,0 veces más caro en dólares (diciembre de 2026)
+
+Comparación del precio mediano de alquiler de vivienda entre Mar del Plata (Argentina) (US$ 618, n = 777) y Marinilla (Colombia) (US$ 600, n = 1.188) en diciembre de 2026. Mar del Plata (Argentina) es 1,0 veces más cara que Marinilla (Colombia) en dólares. Por m²: US$ 11,3 frente a US$ 9,3. Datos en CSV y JSON (CC BY 4.0).
+
+## Resumen del estudio
+
+- Marinilla (Colombia): mediana $ 2.080.000 (US$ 600).
+- Por m²: US$ 11,3 en Mar del Plata (Argentina) y US$ 9,3 en Marinilla (Colombia).
+- Mar del Plata (Argentina): mediana $ 1.000.000 (US$ 618).
+
+**Muestra:** 1.965 avisos únicos. Solo se publica una cifra si tiene al menos 30 avisos (100 para ciudades y países en los indicadores generales).
+
+**Estudio completo con datos descargables (CSV y JSON, CC BY 4.0):** [https://www.aptologia.com/estudios/comparar-alquiler-mar-del-plata-ar-vs-marinilla-co](https://www.aptologia.com/estudios/comparar-alquiler-mar-del-plata-ar-vs-marinilla-co)
+
+Fuente: Aptología, estudio original con datos abiertos · [Metodología](https://www.aptologia.com/datos/metodologia) · [Más estudios](https://www.aptologia.com/estudios)
